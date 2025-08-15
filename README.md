@@ -1,4 +1,4 @@
-# Financial Markets Dynamics Simulation
+# Deep Generative Modeling for Covariance Denoising in Finance
 
 Author: Oualid Missaoui
 
@@ -6,5 +6,5 @@ Author: Oualid Missaoui
 ## Introduction
 Welcome to our repository exploring the application of
 generative deep learning techniques — such as diffusion models 
-and flow matching — for synthesizing financial data.
+and flow matching — to denoise covariance matrices in finance.
 
